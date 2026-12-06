@@ -1,6 +1,6 @@
 # MBA Admissions Dashboard (Power BI)
 
-![Dashboard](MBA-Power-BI-Dashboard.png)
+![Dashboard](MBA-Power-%20BI-Dashboard.png)
 
 An MBA admissions dashboard built in Power BI.
 
